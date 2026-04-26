@@ -1,0 +1,5 @@
+{
+  "name": "pt-agent",
+  "version": "1.0.0",
+  "description": "Penetration testing orchestrator for authorized security assessments"
+}
